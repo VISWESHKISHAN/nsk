@@ -1,0 +1,110 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Syne:wght@500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-overlay"></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top">My Portfolio</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    <nav class="site-nav" id="siteNav">
+      <a href="#about">About</a>
+      <a href="#showreel">Showreel</a>
+      <a href="#skills">Skills</a>
+      <a href="#software">Software</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section reveal" id="hero">
+      <p class="eyebrow">2D Animation Portfolio</p>
+      <h1>SANTHOSH KUMAR N</h1>
+      <p class="title">2D Animator | Character Designer</p>
+      <p class="tagline">Crafting expressive characters and cinematic 2D stories from concept to final animated performance.</p>
+      <a class="cta" href="#showreel">View Showreel</a>
+    </section>
+
+    <section class="section about reveal" id="about">
+      <h2>About</h2>
+      <p>
+        I specialize in character design, 2D storytelling, and full animation production workflows. My process combines stylized illustration, structured rigging, and performance-driven animation in Moho Pro 14 to deliver polished scenes for shorts, ads, and digital content.
+      </p>
+      <p>
+        From 180 degree turnarounds and expressive acting poses to final composited motion, I build characters that read clearly and move with personality.
+      </p>
+    </section>
+
+    <section class="section showreel reveal" id="showreel">
+      <div class="section-head">
+        <h2>Showreel</h2>
+        <p>Auto-loaded from <code>/assets</code></p>
+      </div>
+      <div class="video-grid" id="videoGrid"></div>
+    </section>
+
+    <section class="section skills reveal" id="skills">
+      <h2>Core Skills</h2>
+      <div class="skills-grid">
+        <article class="skill-card">
+          <h3>Character Design</h3>
+          <p>180 degree turnaround sheets with clean silhouettes and construction consistency.</p>
+        </article>
+        <article class="skill-card">
+          <h3>2D Content Creation</h3>
+          <p>Storyboard-aware assets and visual development for production-ready pipelines.</p>
+        </article>
+        <article class="skill-card">
+          <h3>2D Illustration</h3>
+          <p>Stylized illustration for key art, scene design, and narrative-driven visuals.</p>
+        </article>
+        <article class="skill-card">
+          <h3>Rigging & Animation</h3>
+          <p>Character rigging and expressive animation in Moho Pro 14 using bone systems.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section software reveal" id="software">
+      <h2>Software</h2>
+      <article class="software-highlight">
+        <p class="soft-label">Primary Tool</p>
+        <h3>Moho Pro 14</h3>
+        <p>Advanced bone rigging, smart mesh deformation, and efficient 2D animation workflows.</p>
+      </article>
+    </section>
+
+    <section class="section resume reveal" id="resume">
+      <h2>Resume</h2>
+      <p>Preview and download the latest resume and portfolio summary.</p>
+      <div class="resume-actions">
+        <a class="resume-btn" href="assets/resume.jpeg" download>Download Resume</a>
+        <a class="resume-link" href="assets/resume.jpeg" target="_blank" rel="noopener noreferrer">Open Full Preview</a>
+      </div>
+      <figure class="resume-preview-wrap">
+        <img class="resume-preview" src="assets/resume.jpeg" alt="Resume preview for SANTHOSH KUMAR N" loading="lazy" />
+      </figure>
+    </section>
+
+    <section class="section contact reveal" id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:nsksanthoshkumar@gmail.com">nsksanthoshkumar@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> SANTHOSH KUMAR N | 2D Animator</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
